@@ -11,6 +11,7 @@ using E_Commerce_API.Services;
 using FluentValidation;
 using Microsoft.AspNetCore.Identity;
 using E_Commerce_API.Models;
+using Scalar.AspNetCore;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -47,6 +48,8 @@ builder.Services.AddSingleton<IPasswordHasher<User>, PasswordHasher<User>>();
 var keyHandler = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(key));
 
 builder.Services.AddAuthorization();
+builder.Services.AddProblemDetails();
+builder.Services.AddOpenApi();
 
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
@@ -65,6 +68,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 
 var app = builder.Build();
 
+app.UseExceptionHandler();
 app.UseCors("FrontendPolicy");
 app.UseAuthentication();
 app.UseAuthorization();
@@ -72,6 +76,9 @@ app.UseAuthorization();
 app.MapAuthEndpoints();
 app.MapProductsEndpoints();
 app.MapCheckoutEndpoints();
+
+app.MapOpenApi();
+app.MapScalarApiReference();
 
 app.Run();
 

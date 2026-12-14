@@ -1,4 +1,6 @@
-# Nexus Commerce — Full-Stack E-Commerce Platform 🛒
+# Nexus Commerce: Full-Stack E-Commerce Platform
+
+![Nexus Commerce Architecture](docs/architecture.png)
 
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![React 19](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -11,30 +13,24 @@ It features a high-performance **ASP.NET Core Minimal API (.NET 10)** backend wi
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
-- [🏗️ Monorepo Architecture](#️-monorepo-architecture)
-- [⚡ Tech Stack](#-tech-stack)
-- [🛡️ Key Backend Features](#️-key-backend-features)
+- [Monorepo Architecture](#monorepo-architecture)
+- [Tech Stack](#tech-stack)
+- [Key Backend Features](#key-backend-features)
   - [1. Authentication & Role-Based Access Control](#1-authentication--role-based-access-control)
   - [2. Request Validation Pipeline (FluentValidation)](#2-request-validation-pipeline-fluentvalidation)
   - [3. Two-Phase Transactional Checkout & Stripe Webhooks](#3-two-phase-transactional-checkout--stripe-webhooks)
-- [💻 Frontend Features](#-frontend-features)
-- [📡 API Endpoints Reference](#-api-endpoints-reference)
-- [💳 Stripe Payment & Webhook Workflow](#-stripe-payment--webhook-workflow)
-- [🧪 Automated Testing Suite](#-automated-testing-suite)
-- [🚀 Quickstart & Installation](#-quickstart--installation)
-  - [Prerequisites](#prerequisites)
-  - [1. Configure Backend Secrets](#1-configure-backend-secrets)
-  - [2. Run Backend API](#2-run-backend-api)
-  - [3. Run Frontend Storefront](#3-run-frontend-storefront)
-  - [4. Listen for Stripe Webhooks (Local Dev)](#4-listen-for-stripe-webhooks-local-dev)
-- [🔑 Demo Credentials & Test Cards](#-demo-credentials--test-cards)
-- [📜 Roadmap Checklist](#-roadmap-checklist)
+- [Frontend Features](#frontend-features)
+- [API Endpoints Reference](#api-endpoints-reference)
+- [Stripe Payment & Webhook Workflow](#stripe-payment--webhook-workflow)
+- [Automated Testing Suite](#automated-testing-suite)
+- [Quickstart & Installation](#quickstart--installation)
+- [Demo Credentials & Test Cards](#demo-credentials--test-cards)
 
 ---
 
-## 🏗️ Monorepo Architecture
+## Monorepo Architecture
 
 ```
 E-Commerce API/
@@ -94,7 +90,7 @@ E-Commerce API/
 
 ---
 
-## ⚡ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Runtime:** .NET 10 (C# 14)
@@ -299,7 +295,7 @@ dotnet test
 
 ---
 
-## 🚀 Quickstart & Installation
+## Quickstart & Installation
 
 ### Prerequisites
 - [.NET SDK 10](https://dotnet.microsoft.com/download/dotnet/10.0)
@@ -342,7 +338,7 @@ Copy the webhook signing secret output by the Stripe CLI (`whsec_...`) into `app
 
 ---
 
-## 🔑 Demo Credentials & Test Cards
+## Demo Credentials & Test Cards
 
 ### Pre-Seeded Accounts
 
